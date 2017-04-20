@@ -7,8 +7,7 @@ As, you go through each branch, you will find the following:
 * Sign In / Sign Out function
 * Contact form
 * Mini Database ( to test and hold login details)
-
-Our template is specifically a one-page site but we have included a few pages to address all requirements of the project:
-> For every page with a form, build a validation script in JavaScript with some regular expression. 
+* Admin (Employees Page)
+* Listener and Artiste page
 
 Each branch created will have a readme to give you more details about its functions.
